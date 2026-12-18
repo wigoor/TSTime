@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <!-- TSTime app icon: a stopwatch in Tenstar Simulation's colors
+       (slate #40505E, dark steel #2E3942, Tenstar Green #93CB4D, grey #F1F1F1). -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4d5e6c"/>
+      <stop offset="1" stop-color="#2e3942"/>
+    </linearGradient>
+    <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#34414c"/>
+      <stop offset="1" stop-color="#26303a"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="54" fill="url(#bg)"/>
+  <!-- crown and side button -->
+  <rect x="112" y="30" width="32" height="20" rx="6" fill="#93cb4d"/>
+  <rect x="122" y="46" width="12" height="16" fill="#93cb4d"/>
+  <rect x="186" y="62" width="22" height="14" rx="5" fill="#93cb4d" transform="rotate(45 197 69)"/>
+  <!-- face -->
+  <circle cx="128" cy="144" r="84" fill="url(#face)"/>
+  <circle cx="128" cy="144" r="72" fill="none" stroke="#4d5e6c" stroke-width="16"/>
+  <!-- progress: three quarters of the ring -->
+  <path d="M128 72 A72 72 0 1 1 56 144" fill="none" stroke="#93cb4d" stroke-width="16" stroke-linecap="round"/>
+  <!-- hands -->
+  <line x1="128" y1="144" x2="128" y2="96" stroke="#f1f1f1" stroke-width="10" stroke-linecap="round"/>
+  <line x1="128" y1="144" x2="160" y2="160" stroke="#f1f1f1" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="128" cy="144" r="11" fill="#93cb4d"/>
+  <circle cx="128" cy="144" r="4" fill="#2e3942"/>
+</svg>
